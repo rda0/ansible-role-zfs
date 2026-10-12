@@ -56,8 +56,8 @@ def run_check():
     xymon.lifetime = CHECK_LIFETIME
 
     parser = OptionParser()
-    parser.add_option("--warn", dest="capacity_warn", type="int", default=85, metavar="WARN", help="warn if usage > WARN")
-    parser.add_option("--crit", dest="capacity_crit", type="int", default=90, metavar="CRIT", help="crit if usage > CRIT")
+    parser.add_option("--warn", dest="capacity_warn", type="int", default=90, metavar="WARN", help="warn if usage > WARN")
+    parser.add_option("--crit", dest="capacity_crit", type="int", default=95, metavar="CRIT", help="crit if usage > CRIT")
     (options, args) = parser.parse_args()
 
     xymon.color = pymon.STATUS_OK # default
